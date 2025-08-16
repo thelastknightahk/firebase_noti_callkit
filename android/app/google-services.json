@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "482764408776",
+    "project_id": "fir-notificationprime",
+    "storage_bucket": "fir-notificationprime.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482764408776:android:b1aa8dfb323d1b455e62fd",
+        "android_client_info": {
+          "package_name": "com.prime.noti_call"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOpbIl1SCJOd8FmCV_7hggxP_Cz4dRFjc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
